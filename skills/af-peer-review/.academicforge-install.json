@@ -1,0 +1,8 @@
+{
+  "name": "af-peer-review",
+  "source_id": "scientific-agent-skills/scientific-skills/peer-review",
+  "source_name": "peer-review",
+  "source_relative_path": "skills/scientific-agent-skills/scientific-skills/peer-review/SKILL.md",
+  "wrapper_dir": "/data/sony/.codex/skills/af-peer-review",
+  "active_link": "/data/sony/.codex/memories/home/skills/af-peer-review"
+}

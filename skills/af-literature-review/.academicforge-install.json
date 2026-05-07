@@ -1,0 +1,8 @@
+{
+  "name": "af-literature-review",
+  "source_id": "scientific-agent-skills/scientific-skills/literature-review",
+  "source_name": "literature-review",
+  "source_relative_path": "skills/scientific-agent-skills/scientific-skills/literature-review/SKILL.md",
+  "wrapper_dir": "/data/sony/.codex/skills/af-literature-review",
+  "active_link": "/data/sony/.codex/memories/home/skills/af-literature-review"
+}

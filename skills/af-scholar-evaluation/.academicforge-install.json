@@ -1,0 +1,8 @@
+{
+  "name": "af-scholar-evaluation",
+  "source_id": "scientific-agent-skills/scientific-skills/scholar-evaluation",
+  "source_name": "scholar-evaluation",
+  "source_relative_path": "skills/scientific-agent-skills/scientific-skills/scholar-evaluation/SKILL.md",
+  "wrapper_dir": "/data/sony/.codex/skills/af-scholar-evaluation",
+  "active_link": "/data/sony/.codex/memories/home/skills/af-scholar-evaluation"
+}
